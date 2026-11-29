@@ -1,3 +1,10 @@
+# About Me
+I'm an IT student and aspiring Software Engineer passionate about technology, problem-solving, and building meaningful products.
+My journey began with frontend development and gradually evolved towards backend engineering. I'm currently focused on strengthening my software development skills and building practical projects.
+
+Beyond coding, I actively participate in hackathons, innovation programs, and technology communities. These experiences allow me to collaborate with others, explore new ideas, and turn concepts into real-world solutions.
+I believe in continuous learning, embracing challenges, and growing through hands-on experience.
+
 ## 💻 Tech Stack
 
 **Backend**
