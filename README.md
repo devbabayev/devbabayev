@@ -1,4 +1,4 @@
-# About Me
+## About me
 I'm an IT student and aspiring Software Engineer passionate about technology, problem-solving, and building meaningful products.
 My journey began with frontend development and gradually evolved towards backend engineering. I'm currently focused on strengthening my software development skills and building practical projects.
 
