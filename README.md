@@ -3,7 +3,7 @@
 **Backend**
 
 <img src="https://skillicons.dev/icons?i=python,django,go" />
-<img src="https://img.shields.io/badge/Fiber-00ACD7?style=flat-square&logo=go&logoColor=white" height="48" />
+<img src="./fiber.png" height="48" />
 
 **Frontend**
 
