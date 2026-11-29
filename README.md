@@ -1,9 +1,5 @@
 ## About me
-I'm an IT student and aspiring Software Engineer passionate about technology, problem-solving, and building meaningful products.
-My journey began with frontend development and gradually evolved towards backend engineering. I'm currently focused on strengthening my software development skills and building practical projects.
-
-Beyond coding, I actively participate in hackathons, innovation programs, and technology communities. These experiences allow me to collaborate with others, explore new ideas, and turn concepts into real-world solutions.
-I believe in continuous learning, embracing challenges, and growing through hands-on experience.
+I'm an IT student and aspiring Software Engineer passionate about problem-solving and building practical solutions. Focused on backend development, I continuously improve my skills through hands-on projects, hackathons, and innovation programs, embracing every opportunity to learn, collaborate, and grow.
 
 ## 💻 Tech Stack
 
@@ -26,5 +22,6 @@ I believe in continuous learning, embracing challenges, and growing through hand
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/babayevnurlan)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/babayevnurlan)
 [![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/babayevnurlan)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@babayevnurlan)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/babayevnurlan)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thebabayev.dev@EMAIL.COM)
