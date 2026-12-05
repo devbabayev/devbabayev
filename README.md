@@ -1,5 +1,5 @@
 ## About me
-I'm an IT student and aspiring Software Engineer passionate about problem-solving and building practical solutions. Focused on backend development, I continuously improve my skills through hands-on projects, hackathons, and innovation programs, embracing every opportunity to learn, collaborate, and grow.
+I'm an IT student and aspiring Software Engineer passionate about problem-solving and building practical solutions. Focused on backend development, I continuously improve my skills through hands-on projects, hackathons, and innovation programs, embracing every opportunity to learn, collaborate, and grow
 
 ## 💻 Tech Stack
 
